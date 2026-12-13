@@ -69,5 +69,6 @@ Building Docker images.
 | [hell](https://github.com/gsmlg-dev/hell) | Elixir | ⭐️ 0 | 🍴 0 |
 | [native_artifact](https://github.com/gsmlg-dev/native_artifact) | Elixir | ⭐️ 0 | 🍴 0 |
 | [formata](https://github.com/gsmlg-dev/formata) | Elixir | ⭐️ 0 | 🍴 0 |
+| [caddy-plugins](https://github.com/gsmlg-dev/caddy-plugins) | Go | ⭐️ 0 | 🍴 0 |
 
 <!--END_SECTION:repositories-->
