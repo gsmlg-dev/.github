@@ -47,7 +47,7 @@ Building Docker images.
 | [ex_solution](https://github.com/gsmlg-dev/ex_solution) | N/A | ⭐️ 0 | 🍴 0 |
 | [gsmlg_epmd](https://github.com/gsmlg-dev/gsmlg_epmd) | Erlang | ⭐️ 0 | 🍴 0 |
 | [ex_dhcp](https://github.com/gsmlg-dev/ex_dhcp) | Elixir | ⭐️ 0 | 🍴 0 |
-| [SwitchyOmega](https://github.com/gsmlg-dev/SwitchyOmega) | CoffeeScript | ⭐️ 0 | 🍴 0 |
+| [yellow-dogxy](https://github.com/gsmlg-dev/yellow-dogxy) | JavaScript | ⭐️ 0 | 🍴 0 |
 | [route53](https://github.com/gsmlg-dev/route53) | Go | ⭐️ 0 | 🍴 0 |
 | [phoenix_socket_client](https://github.com/gsmlg-dev/phoenix_socket_client) | Elixir | ⭐️ 0 | 🍴 0 |
 | [browser-extension-gemini](https://github.com/gsmlg-dev/browser-extension-gemini) | JavaScript | ⭐️ 0 | 🍴 0 |
